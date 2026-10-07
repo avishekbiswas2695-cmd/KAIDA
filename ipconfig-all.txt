@@ -1,0 +1,69 @@
+
+Windows IP Configuration
+
+   Host Name . . . . . . . . . . . . : LAPTOP-QNGJ5KG6
+   Primary Dns Suffix  . . . . . . . : 
+   Node Type . . . . . . . . . . . . : Hybrid
+   IP Routing Enabled. . . . . . . . : No
+   WINS Proxy Enabled. . . . . . . . : No
+
+Ethernet adapter Ethernet 2:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . : 
+   Description . . . . . . . . . . . : Realtek PCIe GbE Family Controller #2
+   Physical Address. . . . . . . . . : 80-CE-62-83-07-54
+   DHCP Enabled. . . . . . . . . . . : Yes
+   Autoconfiguration Enabled . . . . : Yes
+
+Wireless LAN adapter Local Area Connection* 1:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . : 
+   Description . . . . . . . . . . . : Microsoft Wi-Fi Direct Virtual Adapter
+   Physical Address. . . . . . . . . : 9E-30-5B-3E-AE-6D
+   DHCP Enabled. . . . . . . . . . . : Yes
+   Autoconfiguration Enabled . . . . : Yes
+
+Wireless LAN adapter Local Area Connection* 2:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . : 
+   Description . . . . . . . . . . . : Microsoft Wi-Fi Direct Virtual Adapter #2
+   Physical Address. . . . . . . . . : 9C-30-5B-3E-AE-6D
+   DHCP Enabled. . . . . . . . . . . : Yes
+   Autoconfiguration Enabled . . . . : Yes
+
+Wireless LAN adapter Wi-Fi:
+
+   Connection-specific DNS Suffix  . : 
+   Description . . . . . . . . . . . : Realtek RTL8723DE 802.11b/g/n PCIe Adapter
+   Physical Address. . . . . . . . . : 9C-30-5B-3E-AE-6D
+   DHCP Enabled. . . . . . . . . . . : Yes
+   Autoconfiguration Enabled . . . . : Yes
+   IPv6 Address. . . . . . . . . . . : 2409:4060:389:a5f1:253d:e9a2:28:45ab(Preferred) 
+   Temporary IPv6 Address. . . . . . : 2409:4060:389:a5f1:2076:bc9:7ce1:d03d(Preferred) 
+   Link-local IPv6 Address . . . . . : fe80::253d:e9a2:28:45ab%8(Preferred) 
+   IPv4 Address. . . . . . . . . . . : 192.168.1.100(Preferred) 
+   Subnet Mask . . . . . . . . . . . : 255.255.0.0
+   Lease Obtained. . . . . . . . . . : 03 May 2020 18:53:23
+   Lease Expires . . . . . . . . . . : 04 May 2020 02:53:27
+   Default Gateway . . . . . . . . . : fe80::2cc2:8fff:fe51:3fc6%8
+                                       192.168.1.1
+   DHCP Server . . . . . . . . . . . : 192.168.1.1
+   DHCPv6 IAID . . . . . . . . . . . : 110899291
+   DHCPv6 Client DUID. . . . . . . . : 00-01-00-01-21-F2-53-7C-80-CE-62-83-07-54
+   DNS Servers . . . . . . . . . . . : 2409:4060:389:a5f1:2cc2:8fff:fe51:3fc6
+                                       2409:4060:389:a5f1:2cc2:8fff:fe51:3fc6
+                                       192.168.1.1
+                                       192.168.1.1
+   NetBIOS over Tcpip. . . . . . . . : Enabled
+
+Ethernet adapter Bluetooth Network Connection:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . : 
+   Description . . . . . . . . . . . : Bluetooth Device (Personal Area Network)
+   Physical Address. . . . . . . . . : 9C-30-5B-3E-AE-6E
+   DHCP Enabled. . . . . . . . . . . : Yes
+   Autoconfiguration Enabled . . . . : Yes

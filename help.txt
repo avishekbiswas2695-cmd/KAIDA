@@ -1,0 +1,35 @@
+nslookup "Ex-google.com"
+tracert "Ex-google.com"
+arp -a 
+route print
+ipconfig /all
+nestat -an
+
+show Wi-Fi Password:
+cd/
+netsh
+wlan show profile
+wlan show profile "SSID" key=clear
+
+start notepad "Ex-hope.txt"
+start "Ex-hope.doc"
+
+net user "pc_name"
+tasklist
+sigverif
+driverquery
+driverquery -v
+driverquery -si
+pathping "ip address"
+powercfg/Q
+powercfg/LIST
+systeminfo
+cacls
+doskey/history
+getmac
+wmic bios get serialnumber
+ping -t -l 65500 "ip address" "- it is a flood attack command"
+dxdiag
+netsh wlan show profile
+shutdown
+about

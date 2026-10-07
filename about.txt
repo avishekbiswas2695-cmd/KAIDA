@@ -1,0 +1,7 @@
+About: F.R.I.D.A.Y "HACK Tool"
+Author: Avishek Biswas
+Software: HACK Tool
+Version: 1.1
+This program is distributed in the hope that it will be useful,
+but WITHOUT ANY WARRANTY;
+ 

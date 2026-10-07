@@ -1,0 +1,11 @@
+
+Pinging facebook.com [2a03:2880:f144:82:face:b00c:0:25de] with 32 bytes of data:
+Reply from 2a03:2880:f144:82:face:b00c:0:25de: time=68ms 
+Reply from 2a03:2880:f144:82:face:b00c:0:25de: time=65ms 
+Reply from 2a03:2880:f144:82:face:b00c:0:25de: time=84ms 
+Reply from 2a03:2880:f144:82:face:b00c:0:25de: time=61ms 
+
+Ping statistics for 2a03:2880:f144:82:face:b00c:0:25de:
+    Packets: Sent = 4, Received = 4, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 61ms, Maximum = 84ms, Average = 69ms
